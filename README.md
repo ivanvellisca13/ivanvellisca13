@@ -8,9 +8,9 @@
 
 ## 👨‍💻 Sobre mí
 
-Soy Técnico Superior en **Desarrollo de Aplicaciones Multiplataforma (DAM)** (2024–2026) con base previa en **Sistemas Microinformáticos y Redes (SMR)** y **Electricidad**[cite: 1].
+Soy Técnico Superior en **Desarrollo de Aplicaciones Multiplataforma (DAM)** (2024–2026) con base previa en **Sistemas Microinformáticos y Redes (SMR)** y **Electricidad**.
 
-Durante mi etapa en **NEORIS** (marzo – mayo 2026) como Desarrollador Web trabajé en entornos ágiles, *testing* de aplicaciones, nociones de **AWS Cloud** y tecnologías como **JavaScript, TypeScript, Node.js, Angular y React**[cite: 1]. Busco mi primera oportunidad profesional para seguir creciendo como desarrollador de software[cite: 1].
+Durante mi etapa en **NEORIS** (marzo – mayo 2026) como Desarrollador Web trabajé en entornos ágiles, *testing* de aplicaciones, nociones de **AWS Cloud** y tecnologías como **JavaScript, TypeScript, Node.js, Angular y React**. Busco mi primera oportunidad profesional para seguir creciendo como desarrollador de software.
 
 ---
 
@@ -59,18 +59,16 @@ Aplicación web de catálogo deportivo desarrollada con **JavaScript puro**, HTM
 ### Experiencia
 * **Desarrollador Web (Prácticas) — NEORIS** *(Marzo 2026 – Mayo 2026)*: Trabajo en metodologías ágiles, *testing* de aplicaciones, AWS Cloud y desarrollo con JavaScript, TypeScript, Node.js, Angular y React.
 * **Técnico de Sistemas (Prácticas) — CEIP Condes** *(Marzo 2023 – Junio 2023)*: Mantenimiento y puesta a punto de equipos, pizarras táctiles, tablets y red del centro.
-* **Electricista (Prácticas) — Ayuntamiento** *(Marzo 2021 – Junio 2021)*: Revisión y saneamiento de cableado eléctrico en instalaciones y vía pública[cite: 1].
+* **Electricista (Prácticas) — Ayuntamiento** *(Marzo 2021 – Junio 2021)*: Revisión y saneamiento de cableado eléctrico en instalaciones y vía pública.
 
 ### Formación Académica
 * **Grado Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)** — *IES Julio Verne* (2024–2026)
 * **Grado Medio en Sistemas Microinformáticos y Redes (SMR)** — *IES Aldebarán* (2021–2023)
-* **FP Básica en Electricidad** — *IES Aldebarán* (2019–2021)[cite: 1]
+* **FP Básica en Electricidad** — *IES Aldebarán* (2019–2021)
 
 ---
 
 ## 📜 Certificados e Idiomas
 
 * **Certificados:** Agile Methodology · IA Gen - Fundamentals · Secure Development / DevOps · AWS Cloud.
-* **Idiomas:** Español (Nativo) · Inglés (Nivel Básico)[cite: 1].
-
----
+* **Idiomas:** Español (Nativo) · Inglés (Nivel Básico).
