@@ -1,6 +1,6 @@
 # 👋 ¡Hola! Soy Iván Vellisca Vara
 
-**Desarrollador Multiplataforma Junior (DAM)** recién titulado con experiencia en prácticas en desarrollo web y administración de sistemas. Apasionado por construir software sólido, aprender nuevas tecnologías y aportar en equipos ágiles[cite: 1].
+**Desarrollador Multiplataforma Junior (DAM)** recién titulado con experiencia en prácticas en desarrollo web y administración de sistemas. Apasionado por construir software sólido, aprender nuevas tecnologías y aportar en equipos ágiles.
 
 📫 **Contacto:** [ivanvellisca13@gmail.com](mailto:ivanvellisca13@gmail.com) · [GitHub](https://github.com/ivanvellisca13)
 
